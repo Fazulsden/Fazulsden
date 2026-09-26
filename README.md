@@ -44,10 +44,10 @@ and severity only; full detail is shared with the vendor and, on request, under 
 | Target | Class | Severity | Outcome |
 |---|---|---|---|
 | **Samsung Pass** | Exposed CI/CD credential → broken auth | `Critical` | **$10k** bounty (Bugcrowd) |
-| A Fortune 500 retailer's seller platform | Broken access control (IDOR) → payment redirection | `Critical` | Disclosure in progress |
+| **Walmart** Marketplace | Broken access control (IDOR) → payment redirection ($50M flow at risk) | `Critical` | Disclosure in progress |
 | Large-scale secret-exposure research | Sensitive data exposure (20k+ secrets, 1,600+ repos) | `High` | Coordinated disclosure |
-| A major game publisher | Account-recovery auth bypass | `High` | Reported |
-| A global hardware vendor | Broken access control (document authorization) | `Medium` | Reported |
+| **EA** (Origin) | Account-recovery auth bypass | `High` | Reported |
+| **Dell** | Broken access control (document authorization) | `Medium` | Reported |
 | **IBA Karachi** university portals | Data exposure + auth bypass | `Critical` | Fixed — portal rebuilt |
 
 ### Research
