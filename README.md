@@ -5,8 +5,7 @@
   Responsible disclosure: name a target only if its Public level is `named`; otherwise
   describe by sector. Never add reproduction detail here.
 -->
-
-<h1 align="center">Fazul Al Rehman</h1>
+\</h1>
 <p align="center"><code>~/</code> Offensive Security Researcher &nbsp;·&nbsp; Bug Bounty Hunter</p>
 
 <p align="center">
@@ -18,8 +17,7 @@
 ---
 
 ```console
-$ whoami
-fazul_al_rehman
+
 
 $ cat profile.json
 {
